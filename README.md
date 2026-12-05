@@ -10,7 +10,7 @@ To write, understand, and evaluate advanced prompt engineering techniques—**St
 
 ---
 
-## Scenario (Unit 5 Use Case: AI-Powered Customer Support Chatbot)
+## Scenario (AI-Powered Customer Support Chatbot)
 You are tasked with designing an **AI-powered customer support chatbot** for an e-commerce electronics platform. The chatbot assists customers with:
 1. **Product Troubleshooting** (e.g., connectivity issues, power failures, setup errors)
 2. **Order Tracking** (e.g., shipment status, delayed delivery, tracking updates)
